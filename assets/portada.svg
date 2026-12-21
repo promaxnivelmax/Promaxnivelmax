@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+<defs>
+ <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#140b2b"/><stop offset=".55" stop-color="#5a1f4a"/><stop offset=".8" stop-color="#d9572b"/><stop offset="1" stop-color="#f5a23a"/>
+ </linearGradient>
+ <linearGradient id="rio" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#7a3a3a"/><stop offset="1" stop-color="#160d24"/>
+ </linearGradient>
+ <radialGradient id="sol"><stop offset="0" stop-color="#fff2b8"/><stop offset=".5" stop-color="#ffb43a"/><stop offset="1" stop-color="#ff6a2a" stop-opacity="0"/></radialGradient>
+ <clipPath id="marco"><rect width="1200" height="420" rx="22"/></clipPath>
+ <clipPath id="pill"><rect x="70" y="288" width="600" height="44" rx="22"/></clipPath>
+</defs>
+<style>
+ .sol{animation:latir 5s ease-in-out infinite;transform-origin:930px 300px}
+ @keyframes latir{50%{transform:scale(1.08)}}
+ .llama{animation:llama .9s ease-in-out infinite alternate;transform-origin:center bottom;transform-box:fill-box}
+ .l2{animation-duration:1.3s} .l3{animation-duration:.7s}
+ @keyframes llama{from{transform:scaleY(.75) skewX(-6deg)}to{transform:scaleY(1.15) skewX(6deg)}}
+ .ola{animation:ola 6s linear infinite} .o2{animation-duration:9s;animation-direction:reverse}
+ @keyframes ola{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+ .pez{animation:salto 7s ease-in-out infinite;transform-origin:760px 372px}
+ @keyframes salto{0%,62%{transform:translate(0,40px) rotate(-30deg);opacity:0}66%{opacity:1}75%{transform:translate(40px,-50px) rotate(0deg)}86%{transform:translate(90px,20px) rotate(40deg);opacity:1}90%,100%{transform:translate(95px,45px) rotate(50deg);opacity:0}}
+ .est{animation:titila 3s ease-in-out infinite}
+ @keyframes titila{50%{opacity:.15}}
+ .ln{opacity:0;animation:ver 12.600000000000001s infinite}
+ @keyframes ver{0%{opacity:1}32.33%{opacity:1}33.33%,100%{opacity:0}}
+ @keyframes escribe0{0%{transform:translateX(0)}15.00%,100%{transform:translateX(492px)}}@keyframes escribe1{0%{transform:translateX(0)}15.00%,100%{transform:translateX(416px)}}@keyframes escribe2{0%{transform:translateX(0)}15.00%,100%{transform:translateX(492px)}}
+ .cursor{animation:parpa 1s steps(2) infinite}
+ @keyframes parpa{50%{opacity:0}}
+ .entra{animation:sube 1.2s cubic-bezier(.2,.8,.2,1) both}
+ @keyframes sube{from{opacity:0;transform:translateY(18px)}}
+ @media (prefers-reduced-motion:reduce){*{animation:none!important}.ln{opacity:0}.ln:first-of-type{opacity:1}.ln g{display:none}}
+</style>
+<g clip-path="url(#marco)">
+ <rect width="1200" height="420" fill="url(#cielo)"/>
+ <g fill="#fff">
+  <circle class="est" cx="120" cy="40" r="1.6"/><circle class="est" style="animation-delay:1s" cx="300" cy="80" r="1.2"/>
+  <circle class="est" style="animation-delay:2s" cx="520" cy="35" r="1.8"/><circle class="est" style="animation-delay:.5s" cx="700" cy="70" r="1.3"/>
+  <circle class="est" style="animation-delay:1.6s" cx="1050" cy="45" r="1.6"/><circle class="est" style="animation-delay:2.4s" cx="1150" cy="110" r="1.1"/>
+ </g>
+ <circle class="sol" cx="930" cy="300" r="120" fill="url(#sol)"/>
+ <circle cx="930" cy="300" r="52" fill="#ffd36b"/>
+ <!-- refinería -->
+ <g fill="#1a0f22">
+  <rect x="700" y="230" width="16" height="110"/><rect x="730" y="260" width="12" height="80"/>
+  <rect x="1060" y="215" width="18" height="125"/><rect x="1090" y="250" width="12" height="90"/>
+  <rect x="760" y="290" width="90" height="50" rx="4"/><circle cx="805" cy="290" r="26"/>
+  <rect x="990" y="280" width="60" height="60"/><rect x="1110" y="270" width="90" height="70"/>
+  <path d="M650 340 h560 v10 h-560z"/>
+ </g>
+ <path class="llama" d="M708 230 q-10 -18 0 -34 q10 16 0 34z" fill="#ffb02e"/>
+ <path class="llama l2" d="M1069 215 q-12 -22 0 -40 q12 18 0 40z" fill="#ff8a1f"/>
+ <path class="llama l3" d="M736 260 q-7 -12 0 -24 q7 12 0 24z" fill="#ffd05a"/>
+ <!-- río -->
+ <rect y="345" width="1200" height="75" fill="url(#rio)"/>
+ <g class="ola" stroke="#ffb86a" stroke-opacity=".45" stroke-width="2" fill="none">
+  <path d="M0 362 q25 -6 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/>
+ </g>
+ <g class="ola o2" stroke="#ffe3a8" stroke-opacity=".25" stroke-width="2" fill="none">
+  <path d="M0 388 q25 -5 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0"/>
+ </g>
+ <g class="pez"><path d="M760 372 q22 -12 40 0 q-18 12 -40 0z M800 372 l12 -9 v18z" fill="#c9d4e0"/><circle cx="769" cy="370" r="2" fill="#140b2b"/></g>
+ <!-- textos -->
+ <g class="entra">
+  <text x="80" y="128" font-size="20" fill="#ffcf8a" letter-spacing="1" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Hola, soy</text>
+  <text x="76" y="200" font-size="72" font-weight="800" fill="#fff6ea" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Iván Rodríguez</text>
+  <text x="80" y="244" font-size="22" fill="#f3d9e4" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Barrancabermeja, Santander · Colombia</text>
+ </g>
+ <rect x="70" y="288" width="600" height="44" rx="22" fill="#120c22" stroke="#ff9a4a" stroke-opacity=".5"/>
+ <g class="ln" style="animation-delay:0.0s" clip-path="url(#pill)">
+  <text x="96" y="318" font-size="22" fill="#ffd27a" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Construyo apps conectando herramientas con IA</text>
+  <g style="animation:escribe0 12.600000000000001s steps(28) infinite;animation-delay:0.0s"><rect x="94" y="290" width="640" height="40" fill="#120c22"/><rect class="cursor" x="94" y="298" width="3" height="26" fill="#ffd27a"/></g>
+</g><g class="ln" style="animation-delay:4.2s" clip-path="url(#pill)">
+  <text x="96" y="318" font-size="22" fill="#ffd27a" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Edil de la Comuna 5 de Barrancabermeja</text>
+  <g style="animation:escribe1 12.600000000000001s steps(28) infinite;animation-delay:4.2s"><rect x="94" y="290" width="640" height="40" fill="#120c22"/><rect class="cursor" x="94" y="298" width="3" height="26" fill="#ffd27a"/></g>
+</g><g class="ln" style="animation-delay:8.4s" clip-path="url(#pill)">
+  <text x="96" y="318" font-size="22" fill="#ffd27a" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Aprendiz de desarrollo de software en el SENA</text>
+  <g style="animation:escribe2 12.600000000000001s steps(28) infinite;animation-delay:8.4s"><rect x="94" y="290" width="640" height="40" fill="#120c22"/><rect class="cursor" x="94" y="298" width="3" height="26" fill="#ffd27a"/></g>
+</g>
+</g>
+</svg>

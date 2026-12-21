@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 250" width="1200" height="250">
+<style>
+ .linea{animation:corre 1s linear infinite} @keyframes corre{to{stroke-dashoffset:-12}}
+ .nodo{animation:pop .8s cubic-bezier(.3,1.6,.5,1) both} @keyframes pop{from{opacity:0;transform:translateY(14px)}}
+ @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="250" rx="18" fill="#0d1117" stroke="#30363d"/>
+<text x="40" y="44" font-size="16" fill="#8b949e" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Así conecto cada proyecto</text>
+<path id="p0" d="M195.0 102 L275.0 102" stroke="#30363d" stroke-width="3" stroke-dasharray="6 6" class="linea"/><path id="p1" d="M425.0 102 L505.0 102" stroke="#30363d" stroke-width="3" stroke-dasharray="6 6" class="linea"/><path id="p2" d="M655.0 102 L735.0 102" stroke="#30363d" stroke-width="3" stroke-dasharray="6 6" class="linea"/><path id="p3" d="M885.0 102 L936.25 102" stroke="#30363d" stroke-width="3" stroke-dasharray="6 6" class="linea"/><path id="sb" d="M580 134 C580 190 700 200 810 134" stroke="#30363d" stroke-width="3" stroke-dasharray="6 6" fill="none" class="linea"/>
+<circle r="6" fill="#3ecf8e"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#sb" xlink:href="#sb"/></animateMotion></circle>
+<g class="nodo" style="animation-delay:1.3s"><rect x="625" y="176" width="140" height="44" rx="12" fill="#161b22" stroke="#3ecf8e" stroke-width="2"/>
+<text x="695" y="205" text-anchor="middle" font-size="18" font-weight="700" fill="#3ecf8e" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Supabase</text></g><circle r="6" fill="#e8875a"><animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite"><mpath href="#p0" xlink:href="#p0"/></animateMotion></circle><circle r="6" fill="#c9d1d9"><animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite"><mpath href="#p1" xlink:href="#p1"/></animateMotion></circle><circle r="6" fill="#ffffff"><animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite"><mpath href="#p2" xlink:href="#p2"/></animateMotion></circle><circle r="6" fill="#7ee0a8"><animateMotion dur="1.6s" begin="1.2000000000000002s" repeatCount="indefinite"><mpath href="#p3" xlink:href="#p3"/></animateMotion></circle><g class="nodo" style="animation-delay:0.0s">
+ <rect x="45.0" y="70" width="150" height="64" rx="16" fill="#161b22" stroke="#ffd27a" stroke-width="2"/>
+ <text x="120" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#ffd27a" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">La idea</text></g><g class="nodo" style="animation-delay:0.25s">
+ <rect x="275.0" y="70" width="150" height="64" rx="16" fill="#161b22" stroke="#e8875a" stroke-width="2"/>
+ <text x="350" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#e8875a" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Claude</text></g><g class="nodo" style="animation-delay:0.5s">
+ <rect x="505.0" y="70" width="150" height="64" rx="16" fill="#161b22" stroke="#c9d1d9" stroke-width="2"/>
+ <text x="580" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#c9d1d9" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">GitHub</text></g><g class="nodo" style="animation-delay:0.75s">
+ <rect x="735.0" y="70" width="150" height="64" rx="16" fill="#161b22" stroke="#ffffff" stroke-width="2"/>
+ <text x="810" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Vercel</text></g><g class="nodo" style="animation-delay:1.0s">
+ <rect x="936.25" y="70" width="227.5" height="64" rx="16" fill="#161b22" stroke="#7ee0a8" stroke-width="2"/>
+ <text x="1050" y="110" text-anchor="middle" font-size="22" font-weight="700" fill="#7ee0a8" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">La gente lo usa</text></g>
+</svg>

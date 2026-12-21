@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" width="600" height="176">
+<defs><linearGradient id="brillo" x1="0" x2="1"><stop offset="0" stop-color="#d2a8ff" stop-opacity="0"/><stop offset=".5" stop-color="#d2a8ff" stop-opacity=".35"/><stop offset="1" stop-color="#d2a8ff" stop-opacity="0"/></linearGradient>
+<clipPath id="m"><rect width="600" height="176" rx="16"/></clipPath></defs>
+<style>
+ .b{animation:pasa 5s ease-in-out infinite} @keyframes pasa{0%{transform:translateX(-300px)}60%,100%{transform:translateX(700px)}}
+ .pto{animation:late 1.6s ease-in-out infinite;transform-origin:center;transform-box:fill-box} @keyframes late{50%{transform:scale(1.6);opacity:.4}}
+ .ba{animation:crece 1.2s cubic-bezier(.2,.8,.2,1) both;transform-origin:left;transform-box:fill-box} @keyframes crece{from{transform:scaleX(0)}}
+ @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#m)">
+<rect width="600" height="176" fill="#0d1117"/>
+<rect class="b" x="0" y="0" width="220" height="176" fill="url(#brillo)" opacity=".5"/>
+<rect class="ba" x="0" y="0" width="6" height="176" fill="#d2a8ff"/>
+</g>
+<rect x=".5" y=".5" width="599" height="175" rx="16" fill="none" stroke="#30363d"/>
+<text x="28" y="48" font-size="26" font-weight="800" fill="#f0f6fc" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Caja de Internet La 52</text>
+<circle class="pto" cx="513" cy="40" r="5" fill="#d2a8ff"/>
+<text x="572" y="45" text-anchor="end" font-size="14" fill="#d2a8ff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">En uso</text>
+<text x="28" y="82" font-size="16" fill="#c9d1d9" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">La caja diaria de mi negocio en el celular</text>
+<text x="28" y="104" font-size="16" fill="#c9d1d9" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">con totales por empleado y panel de finanzas</text>
+<rect x="28" y="126" width="68" height="26" rx="13" fill="#d2a8ff" fill-opacity=".12" stroke="#d2a8ff" stroke-opacity=".5"/><text x="62" y="144" text-anchor="middle" font-size="13" fill="#d2a8ff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">React</text><rect x="104.0" y="126" width="93" height="26" rx="13" fill="#d2a8ff" fill-opacity=".12" stroke="#d2a8ff" stroke-opacity=".5"/><text x="151" y="144" text-anchor="middle" font-size="13" fill="#d2a8ff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Supabase</text><rect x="205.2" y="126" width="76" height="26" rx="13" fill="#d2a8ff" fill-opacity=".12" stroke="#d2a8ff" stroke-opacity=".5"/><text x="243" y="144" text-anchor="middle" font-size="13" fill="#d2a8ff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Vercel</text><rect x="289.6" y="126" width="76" height="26" rx="13" fill="#d2a8ff" fill-opacity=".12" stroke="#d2a8ff" stroke-opacity=".5"/><text x="328" y="144" text-anchor="middle" font-size="13" fill="#d2a8ff" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Claude</text>
+</svg>

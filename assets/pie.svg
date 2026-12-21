@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90">
+<style>.o{animation:o 7s linear infinite}.o2{animation-duration:11s;animation-direction:reverse}@keyframes o{to{transform:translateX(-200px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g class="o" fill="#5a1f4a" fill-opacity=".8"><path d="M0 40 q50 -20 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V90 H0z"/></g>
+<g class="o o2" fill="#d9572b" fill-opacity=".7"><path d="M0 58 q50 -16 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 V90 H0z"/></g>
+<text x="600" y="84" text-anchor="middle" font-size="14" fill="#fff6ea" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">Hecho desde Barrancabermeja, a orillas del río Magdalena</text>
+</svg>
